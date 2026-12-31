@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Trading Chart Candlestick and Shield Indicator -->
+    <path
+        android:fillColor="#00E599"
+        android:pathData="M34,44 h8 v32 h-8 z M37,36 h2 v8 h-2 z M37,76 h2 v8 h-2 z"/>
+    <path
+        android:fillColor="#FF3D57"
+        android:pathData="M66,32 h8 v28 h-8 z M69,24 h2 v8 h-2 z M69,60 h2 v8 h-2 z"/>
+    <!-- Upper Circuit Barrier Line -->
+    <path
+        android:strokeColor="#FFB300"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,24 L84,24"/>
+    <!-- Square-Off Trigger Marker -->
+    <path
+        android:fillColor="#00E599"
+        android:pathData="M54,20 L62,28 L58,28 L58,40 L50,40 L50,28 L46,28 Z"/>
+</vector>

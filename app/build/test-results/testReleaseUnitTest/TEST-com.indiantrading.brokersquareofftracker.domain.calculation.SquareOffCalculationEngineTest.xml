@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.indiantrading.brokersquareofftracker.domain.calculation.SquareOffCalculationEngineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-31T08:58:30" hostname="devbox" time="0.017">
+  <properties/>
+  <testcase name="testDhanTightBufferCalculation" classname="com.indiantrading.brokersquareofftracker.domain.calculation.SquareOffCalculationEngineTest" time="0.005"/>
+  <testcase name="testUserScenario_mStock_suzlonCalculation" classname="com.indiantrading.brokersquareofftracker.domain.calculation.SquareOffCalculationEngineTest" time="0.0"/>
+  <testcase name="testInvalidUpperCircuit_throwsException" classname="com.indiantrading.brokersquareofftracker.domain.calculation.SquareOffCalculationEngineTest" time="0.012"/>
+  <testcase name="testZerodhaCircuitBufferComparison" classname="com.indiantrading.brokersquareofftracker.domain.calculation.SquareOffCalculationEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
